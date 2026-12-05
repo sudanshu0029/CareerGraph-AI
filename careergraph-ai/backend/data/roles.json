@@ -1,0 +1,61 @@
+{
+  "AI Engineer": {
+    "required_skills": {
+      "python": 10,
+      "machine learning": 10,
+      "deep learning": 9,
+      "pytorch": 9,
+      "tensorflow": 7,
+      "nlp": 8,
+      "transformers": 8,
+      "hugging face": 6,
+      "fastapi": 5,
+      "docker": 5,
+      "aws": 5,
+      "sql": 4,
+      "git": 3
+    }
+  },
+  "Machine Learning Engineer": {
+    "required_skills": {
+      "python": 10,
+      "machine learning": 10,
+      "scikit-learn": 8,
+      "pandas": 7,
+      "numpy": 7,
+      "pytorch": 8,
+      "tensorflow": 7,
+      "sql": 5,
+      "fastapi": 4,
+      "docker": 5,
+      "git": 3
+    }
+  },
+  "Data Scientist": {
+    "required_skills": {
+      "python": 10,
+      "pandas": 9,
+      "numpy": 8,
+      "sql": 8,
+      "statistics": 10,
+      "machine learning": 9,
+      "scikit-learn": 8,
+      "matplotlib": 5,
+      "data visualization": 6,
+      "feature engineering": 8
+    }
+  },
+  "Software Engineer": {
+    "required_skills": [
+    "python",
+    "java",
+    "c++",
+    "javascript",
+    "react",
+    "node.js",
+    "sql",
+    "git",
+    "docker"
+    ]
+  }
+}

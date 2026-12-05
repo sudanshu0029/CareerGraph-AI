@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+**/uploads/*
+!**/uploads/.gitkeep
+**/qdrant_data/
+node_modules/
+dist/
+test-results/
+playwright-report/
+.imports/
+.local-backups/

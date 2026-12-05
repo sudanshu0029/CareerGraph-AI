@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "topic": "nlp",
+    "text": "Natural Language Processing or NLP is a field of artificial intelligence focused on enabling computers to understand and process human language. Important foundations include text preprocessing, tokenization, stemming, lemmatization, embeddings and text classification."
+  },
+  {
+    "id": 2,
+    "topic": "transformers",
+    "text": "Transformers are deep learning architectures based heavily on attention mechanisms. Before learning Transformers, a learner should understand basic NLP, embeddings, neural networks and the idea of attention."
+  },
+  {
+    "id": 3,
+    "topic": "attention",
+    "text": "Attention allows a neural network to focus on the most relevant parts of an input. Self-attention allows tokens in the same sequence to interact with each other and is a fundamental component of Transformer architectures."
+  },
+  {
+    "id": 4,
+    "topic": "hugging-face",
+    "text": "Hugging Face provides libraries and pretrained models for NLP and Transformer applications. Important concepts include tokenizers, pipelines, pretrained models, model inference and fine-tuning."
+  },
+  {
+    "id": 5,
+    "topic": "tensorflow",
+    "text": "TensorFlow is a deep learning framework used to build, train and deploy neural networks. Important topics include tensors, Keras, neural network layers, optimization, training and model evaluation."
+  },
+  {
+    "id": 6,
+    "topic": "pytorch",
+    "text": "PyTorch is a deep learning framework widely used for neural networks and AI research. Important concepts include tensors, autograd, neural network modules, optimizers, training loops and model evaluation."
+  },
+  {
+    "id": 7,
+    "topic": "fastapi",
+    "text": "FastAPI is a Python framework used to build REST APIs. In AI engineering it is commonly used to expose trained machine learning models as web services."
+  },
+  {
+    "id": 8,
+    "topic": "docker",
+    "text": "Docker packages an application and its dependencies inside containers so the application can run consistently across different systems. AI engineers use Docker to package APIs, models and production services."
+  },
+  {
+    "id": 9,
+    "topic": "machine-learning",
+    "text": "Machine learning enables systems to learn patterns from data. Important concepts include supervised learning, unsupervised learning, feature engineering, training, validation, testing and model evaluation."
+  },
+  {
+    "id": 10,
+    "topic": "deep-learning",
+    "text": "Deep learning is a branch of machine learning based on neural networks with multiple layers. Important foundations include activation functions, loss functions, backpropagation and gradient descent."
+  },
+  {
+    "id": 11,
+    "topic": "ai-engineer",
+    "text": "An AI Engineer commonly needs strong Python, machine learning and deep learning knowledge along with model serving, APIs, deployment and cloud fundamentals. Modern AI Engineer roles may also involve Transformers, NLP, RAG, vector databases and generative AI."
+  },
+  {
+    "id": 12,
+    "topic": "rag",
+    "text": "Retrieval-Augmented Generation combines information retrieval with a large language model. A user question is embedded, relevant documents are retrieved from a vector database, and those documents are supplied to the language model as context."
+  }
+]
